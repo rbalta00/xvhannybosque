@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invitación XV | Hannia Victoria</title>
+  <meta name="description" content="Invitación interactiva personalizada para los XV años de Hannia Victoria Romero Barra" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#f6f3ea;
+      --paper:#faf8f1;
+      --paper-2:#f3efe4;
+      --green:#687160;
+      --green-dark:#43503d;
+      --brown:#765138;
+      --brown-dark:#5a3823;
+      --gold:#b89667;
+      --text:#55463b;
+      --muted:#706256;
+      --line:rgba(118,81,56,.18);
+      --shadow:0 22px 55px rgba(73,58,43,.12);
+      --radius:28px;
+      --serif:'Cormorant Garamond', serif;
+      --script:'Great Vibes', cursive;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:var(--serif);
+      color:var(--text);
+      background:linear-gradient(180deg,#f6f3ea 0%, #f8f6ef 100%);
+      overflow-x:hidden;
+    }
+    body.lock{overflow:hidden}
+    a{color:inherit;text-decoration:none}
+
+    .forest-bg{
+      position:fixed;
+      inset:0;
+      z-index:0;
+      pointer-events:none;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(255,255,255,.55), transparent 23%),
+        linear-gradient(180deg, rgba(246,243,234,.98), rgba(248,246,239,.98));
+    }
+
+    .forest-bg::before,
+    .forest-bg::after{
+      content:"";
+      position:absolute;
+      top:0;
+      width:34vw;
+      max-width:310px;
+      min-width:150px;
+      height:100%;
+      background-repeat:no-repeat;
+      background-size:100% 100%;
+      opacity:.95;
+      filter:blur(.2px);
+    }
+
+    .forest-bg::before{
+      left:0;
+      background-image:url("data:image/svg+xml;utf8,
+      <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 1400'>
+        <rect width='320' height='1400' fill='none'/>
+        <path d='M95 1400 C78 1120 72 940 84 760 C96 560 84 350 116 0 L178 0 C162 218 178 380 182 540 C186 725 180 920 198 1400 Z' fill='%23725138'/>
+        <path d='M128 1400 C116 1185 126 950 132 770 C138 560 136 360 158 0' stroke='%235a3823' stroke-width='7' fill='none' opacity='.55'/>
+        <path d='M168 1400 C160 1208 164 1000 168 832 C172 662 176 480 190 0' stroke='%2383624b' stroke-width='5' fill='none' opacity='.55'/>
+        <path d='M162 240 C116 206 90 152 72 108' stroke='%23725138' stroke-width='10' fill='none' opacity='.8'/>
+        <path d='M154 194 C106 164 74 126 34 92' stroke='%23725138' stroke-width='9' fill='none' opacity='.75'/>
+        <path d='M170 220 C214 176 252 146 286 112' stroke='%23725138' stroke-width='10' fill='none' opacity='.78'/>
+        <path d='M176 162 C228 126 260 94 304 66' stroke='%23725138' stroke-width='8' fill='none' opacity='.72'/>
+        <g fill='%236c7764' opacity='.78'>
+          <circle cx='54' cy='98' r='28'/><circle cx='82' cy='88' r='25'/><circle cx='116' cy='96' r='31'/><circle cx='92' cy='118' r='28'/>
+          <circle cx='24' cy='138' r='26'/><circle cx='60' cy='144' r='24'/><circle cx='110' cy='140' r='26'/>
+          <circle cx='234' cy='140' r='34'/><circle cx='264' cy='120' r='30'/><circle cx='298' cy='118' r='26'/><circle cx='260' cy='162' r='28'/>
+          <circle cx='192' cy='176' r='26'/><circle cx='224' cy='182' r='30'/><circle cx='280' cy='176' r='26'/>
+        </g>
+        <g fill='%23808a76' opacity='.75'>
+          <circle cx='108' cy='44' r='24'/><circle cx='136' cy='32' r='28'/><circle cx='168' cy='38' r='30'/><circle cx='194' cy='52' r='24'/>
+          <circle cx='214' cy='70' r='24'/><circle cx='84' cy='58' r='20'/><circle cx='248' cy='84' r='22'/>
+        </g>
+        <g fill='%2367755d' opacity='.66'>
+          <circle cx='42' cy='224' r='18'/><circle cx='68' cy='214' r='15'/><circle cx='98' cy='224' r='18'/>
+          <circle cx='244' cy='226' r='18'/><circle cx='268' cy='212' r='16'/><circle cx='294' cy='224' r='17'/>
+        </g>
+        <g fill='%23edf0e6' opacity='.85'>
+          <circle cx='60' cy='136' r='3'/><circle cx='90' cy='150' r='3'/><circle cx='252' cy='160' r='3'/><circle cx='274' cy='134' r='3'/>
+        </g>
+        <g fill='%23ffffff' opacity='.92'>
+          <circle cx='52' cy='1320' r='7'/><circle cx='60' cy='1324' r='6'/><circle cx='68' cy='1318' r='6'/><circle cx='60' cy='1312' r='6'/>
+          <circle cx='114' cy='1292' r='7'/><circle cx='122' cy='1296' r='6'/><circle cx='130' cy='1290' r='6'/><circle cx='122' cy='1284' r='6'/>
+          <circle cx='82' cy='1358' r='7'/><circle cx='90' cy='1362' r='6'/><circle cx='98' cy='1356' r='6'/><circle cx='90' cy='1350' r='6'/>
+        </g>
+        <g fill='%239fba84' opacity='.55'>
+          <path d='M10 1400 C38 1338 58 1314 88 1264'/><path d='M74 1400 C92 1352 102 1320 118 1282'/><path d='M116 1400 C136 1342 152 1308 164 1268'/>
+        </g>
+      </svg>");
+    }
+
+    .forest-bg::after{
+      right:0;
+      transform:scaleX(-1);
+      background-image:url("data:image/svg+xml;utf8,
+      <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 1400'>
+        <rect width='320' height='1400' fill='none'/>
+        <path d='M95 1400 C78 1120 72 940 84 760 C96 560 84 350 116 0 L178 0 C162 218 178 380 182 540 C186 725 180 920 198 1400 Z' fill='%23725138'/>
+        <path d='M128 1400 C116 1185 126 950 132 770 C138 560 136 360 158 0' stroke='%235a3823' stroke-width='7' fill='none' opacity='.55'/>
+        <path d='M168 1400 C160 1208 164 1000 168 832 C172 662 176 480 190 0' stroke='%2383624b' stroke-width='5' fill='none' opacity='.55'/>
+        <path d='M162 240 C116 206 90 152 72 108' stroke='%23725138' stroke-width='10' fill='none' opacity='.8'/>
+        <path d='M154 194 C106 164 74 126 34 92' stroke='%23725138' stroke-width='9' fill='none' opacity='.75'/>
+        <path d='M170 220 C214 176 252 146 286 112' stroke='%23725138' stroke-width='10' fill='none' opacity='.78'/>
+        <path d='M176 162 C228 126 260 94 304 66' stroke='%23725138' stroke-width='8' fill='none' opacity='.72'/>
+        <g fill='%236c7764' opacity='.78'>
+          <circle cx='54' cy='98' r='28'/><circle cx='82' cy='88' r='25'/><circle cx='116' cy='96' r='31'/><circle cx='92' cy='118' r='28'/>
+          <circle cx='24' cy='138' r='26'/><circle cx='60' cy='144' r='24'/><circle cx='110' cy='140' r='26'/>
+          <circle cx='234' cy='140' r='34'/><circle cx='264' cy='120' r='30'/><circle cx='298' cy='118' r='26'/><circle cx='260' cy='162' r='28'/>
+          <circle cx='192' cy='176' r='26'/><circle cx='224' cy='182' r='30'/><circle cx='280' cy='176' r='26'/>
+        </g>
+        <g fill='%23808a76' opacity='.75'>
+          <circle cx='108' cy='44' r='24'/><circle cx='136' cy='32' r='28'/><circle cx='168' cy='38' r='30'/><circle cx='194' cy='52' r='24'/>
+          <circle cx='214' cy='70' r='24'/><circle cx='84' cy='58' r='20'/><circle cx='248' cy='84' r='22'/>
+        </g>
+        <g fill='%2367755d' opacity='.66'>
+          <circle cx='42' cy='224' r='18'/><circle cx='68' cy='214' r='15'/><circle cx='98' cy='224' r='18'/>
+          <circle cx='244' cy='226' r='18'/><circle cx='268' cy='212' r='16'/><circle cx='294' cy='224' r='17'/>
+        </g>
+        <g fill='%23edf0e6' opacity='.85'>
+          <circle cx='60' cy='136' r='3'/><circle cx='90' cy='150' r='3'/><circle cx='252' cy='160' r='3'/><circle cx='274' cy='134' r='3'/>
+        </g>
+        <g fill='%23ffffff' opacity='.92'>
+          <circle cx='52' cy='1320' r='7'/><circle cx='60' cy='1324' r='6'/><circle cx='68' cy='1318' r='6'/><circle cx='60' cy='1312' r='6'/>
+          <circle cx='114' cy='1292' r='7'/><circle cx='122' cy='1296' r='6'/><circle cx='130' cy='1290' r='6'/><circle cx='122' cy='1284' r='6'/>
+          <circle cx='82' cy='1358' r='7'/><circle cx='90' cy='1362' r='6'/><circle cx='98' cy='1356' r='6'/><circle cx='90' cy='1350' r='6'/>
+        </g>
+        <g fill='%239fba84' opacity='.55'>
+          <path d='M10 1400 C38 1338 58 1314 88 1264'/><path d='M74 1400 C92 1352 102 1320 118 1282'/><path d='M116 1400 C136 1342 152 1308 164 1268'/>
+        </g>
+      </svg>");
+    }
+
+    .petals{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+    .petals span{
+      position:absolute;
+      top:-80px;
+      color:rgba(118,81,56,.18);
+      font-size:18px;
+      animation:fall linear infinite;
+    }
+    .petals span:nth-child(1){left:6%;animation-duration:12s}
+    .petals span:nth-child(2){left:14%;animation-duration:16s;animation-delay:3s}
+    .petals span:nth-child(3){left:25%;animation-duration:14s;animation-delay:1s}
+    .petals span:nth-child(4){left:37%;animation-duration:18s;animation-delay:6s}
+    .petals span:nth-child(5){left:50%;animation-duration:15s;animation-delay:2s}
+    .petals span:nth-child(6){left:63%;animation-duration:17s;animation-delay:4s}
+    .petals span:nth-child(7){left:76%;animation-duration:13s;animation-delay:5s}
+    .petals span:nth-child(8){left:89%;animation-duration:16s;animation-delay:1s}
+    @keyframes fall{
+      0%{transform:translateY(-80px) rotate(0deg);opacity:0}
+      10%{opacity:1}
+      90%{opacity:.8}
+      100%{transform:translateY(108vh) rotate(360deg);opacity:0}
+    }
+
+    .container{width:min(900px, calc(100% - 28px));margin:0 auto;position:relative;z-index:2}
+    section{padding:70px 0;position:relative;z-index:2}
+
+    .caps{
+      font-size:15px;
+      letter-spacing:.22em;
+      text-transform:uppercase;
+      color:var(--muted);
+      text-align:center;
+    }
+    .script{font-family:var(--script);font-weight:400;line-height:1}
+    .divider{
+      width:min(300px, 72%);
+      height:1px;
+      margin:22px auto;
+      background:linear-gradient(90deg, transparent, rgba(118,81,56,.35), transparent);
+    }
+
+    .paper{
+      background:
+        radial-gradient(circle at 50% 16%, rgba(255,255,255,.5), transparent 22%),
+        linear-gradient(180deg, rgba(250,248,241,.95), rgba(243,239,228,.95));
+      border:1px solid rgba(118,81,56,.12);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+      backdrop-filter: blur(5px);
+    }
+
+    .paper::before{
+      content:"";
+      position:absolute;
+      inset:16px;
+      border:1px solid rgba(118,81,56,.10);
+      border-radius:calc(var(--radius) - 10px);
+      pointer-events:none;
+    }
+
+    .cover{
+      position:fixed;
+      inset:0;
+      z-index:50;
+      display:grid;
+      place-items:center;
+      padding:20px;
+      background:rgba(246,243,234,.95);
+      transition:opacity .8s ease, visibility .8s ease;
+    }
+    .cover.hide{opacity:0;visibility:hidden}
+    .cover-card{
+      width:min(430px,100%);
+      padding:34px 24px;
+      text-align:center;
+    }
+    .cover-title{font-size:62px;color:var(--brown-dark);margin:10px 0 6px}
+    .cover-sub{font-size:18px;line-height:1.6;color:var(--muted);margin-bottom:18px}
+
+    .envelope{
+      width:100%;height:250px;position:relative;cursor:pointer;
+      perspective:1000px;margin:12px 0 22px;
+      filter:drop-shadow(0 20px 30px rgba(90,56,35,.14));
+    }
+    .env-body{
+      position:absolute;inset:0;border-radius:20px;overflow:hidden;
+      background:linear-gradient(135deg,#f8f3e9,#efe7d7 60%,#e8decb 100%);
+      border:1px solid rgba(118,81,56,.18);
+    }
+    .env-body:before,.env-body:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid}
+    .env-body:before{left:0;border-width:126px 200px 0 0;border-color:rgba(190,170,143,.65) transparent transparent}
+    .env-body:after{right:0;border-width:126px 0 0 200px;border-color:rgba(255,255,255,.55) transparent transparent}
+    .env-flap{
+      position:absolute;left:0;top:0;width:100%;height:140px;
+      background:linear-gradient(180deg,#fdfaf2,#efe6d4);
+      clip-path:polygon(0 0,100% 0,50% 100%);
+      transform-origin:top;
+      transition:transform .9s ease;
+      z-index:3;
+      border-radius:20px 20px 0 0;
+      border:1px solid rgba(118,81,56,.10);
+    }
+    .envelope.open .env-flap{transform:rotateX(180deg)}
+    .letter{
+      position:absolute;left:8%;right:8%;bottom:18px;height:170px;
+      display:grid;place-items:center;border-radius:18px;
+      background:linear-gradient(180deg, rgba(255,255,255,.88), rgba(247,243,234,.93));
+      border:1px solid rgba(118,81,56,.15);
+      transform:translateY(18px);
+      transition:transform .9s ease .1s;
+      z-index:2;
+      padding:18px;
+      text-align:center;
+    }
+    .envelope.open .letter{transform:translateY(-58px)}
+
+    .seal{
+      width:62px;height:62px;border-radius:50%;margin:0 auto 10px;
+      display:grid;place-items:center;
+      background:radial-gradient(circle at 30% 30%, #d8c2a0, #b89667);
+      color:white;font-size:28px;box-shadow:0 12px 25px rgba(118,81,56,.18)
+    }
+
+    .btn{
+      appearance:none;border:none;border-radius:999px;cursor:pointer;
+      display:inline-flex;align-items:center;justify-content:center;
+      min-height:50px;padding:14px 24px;font-size:18px;
+      font-family:var(--serif);transition:transform .18s ease, box-shadow .18s ease;
+    }
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:linear-gradient(135deg,#8f6a4c,#6f4d36);color:#fff;box-shadow:0 14px 24px rgba(90,56,35,.18)}
+    .btn-light{background:linear-gradient(135deg,#fbf8f1,#efe7d7);color:var(--brown-dark);border:1px solid rgba(118,81,56,.14)}
+    .btn-outline{background:transparent;border:1px solid rgba(118,81,56,.22);color:var(--brown-dark)}
+
+    .main{display:none}
+    .main.show{display:block}
+
+    .hero{min-height:100svh;display:grid;align-items:center;padding:40px 0 50px}
+    .hero-card{padding:52px 30px;text-align:center}
+    .hero h1{font-size:clamp(76px, 16vw, 124px);color:var(--brown-dark);margin:12px 0 10px}
+    .hero h2{font-size:clamp(46px, 9vw, 72px);color:var(--brown-dark);font-family:var(--script);font-weight:400;line-height:1.05}
+    .hero p{max-width:620px;margin:0 auto;font-size:24px;line-height:1.55;color:var(--muted)}
+    .date-display{font-size:clamp(44px, 10vw, 64px);color:var(--brown-dark);font-family:var(--script);margin:12px 0 6px}
+
+    .reveal{opacity:0;transform:translateY(28px);transition:all .7s ease}
+    .reveal.visible{opacity:1;transform:none}
+
+    .section-title{text-align:center;margin-bottom:26px}
+    .section-title h3{font-size:54px;color:var(--brown-dark);font-family:var(--script);font-weight:400}
+    .section-title p{font-size:22px;color:var(--muted);line-height:1.6;max-width:700px;margin:8px auto 0}
+
+    .parents-grid,.details-grid,.map-grid,.gallery-grid,.countdown-grid,.passes-grid{
+      display:grid;gap:18px;
+    }
+    .parents-grid{grid-template-columns:repeat(3,1fr)}
+    .details-grid,.map-grid{grid-template-columns:repeat(2,1fr)}
+    .gallery-grid{grid-template-columns:repeat(3,1fr)}
+    .countdown-grid{grid-template-columns:repeat(4,1fr)}
+    .passes-grid{grid-template-columns:1.2fr .8fr}
+
+    .card{padding:24px 22px;position:relative}
+    .card h4{font-size:31px;color:var(--brown-dark);font-weight:600;margin-bottom:10px;text-align:center}
+    .card p{font-size:21px;line-height:1.55;color:var(--muted);text-align:center}
+
+    .count-box,.info-box,.map-box,.pass-box{padding:24px}
+    .count-box strong{display:block;font-size:48px;color:var(--brown-dark);text-align:center}
+    .count-box span{display:block;text-align:center;font-size:17px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+
+    .timeline{max-width:800px;margin:0 auto}
+    .timeline-item{display:grid;grid-template-columns:82px 1fr;gap:16px;align-items:start;margin-bottom:16px}
+    .timeline-dot{
+      width:68px;height:68px;border-radius:50%;display:grid;place-items:center;
+      background:linear-gradient(135deg,#f9f5ec,#ece2d0);border:1px solid rgba(118,81,56,.14);
+      font-size:28px;color:var(--brown-dark)
+    }
+    .timeline-content{padding:20px 22px}
+    .timeline-content h4{text-align:left;font-size:28px}
+    .timeline-content p{text-align:left;font-size:20px}
+
+    .gallery-item{
+      min-height:230px;display:grid;place-items:center;text-align:center;padding:16px;
+      font-size:24px;color:var(--brown-dark);
+    }
+    .gallery-note{font-size:18px;color:var(--muted)}
+
+    .map-actions,.hero-actions,.rsvp-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:20px}
+
+    .guest-tag{
+      display:inline-block;margin:18px auto 0;padding:12px 18px;border-radius:999px;
+      background:rgba(255,255,255,.55);border:1px solid rgba(118,81,56,.14);
+      font-size:22px;color:var(--brown-dark)
+    }
+
+    .pass-highlight{
+      display:flex;align-items:center;justify-content:center;gap:14px;
+      font-size:24px;color:var(--brown-dark);text-align:center;
+    }
+    .pass-number{
+      width:86px;height:86px;border-radius:50%;display:grid;place-items:center;
+      background:linear-gradient(135deg,#f7efe1,#e7d7bd);border:1px solid rgba(118,81,56,.14);
+      font-size:42px;font-weight:700;color:var(--brown-dark)
+    }
+
+    .music-btn{
+      position:fixed;right:16px;bottom:16px;z-index:30;
+      width:56px;height:56px;border-radius:50%;border:none;cursor:pointer;
+      background:linear-gradient(135deg,#f8f3e9,#e9decb);color:var(--brown-dark);font-size:24px;
+      box-shadow:0 10px 18px rgba(90,56,35,.14)
+    }
+
+    footer{padding:55px 0 70px;position:relative;z-index:2}
+    footer .paper{padding:34px 24px;text-align:center}
+    footer h3{font-size:58px;color:var(--brown-dark);font-family:var(--script);font-weight:400}
+    footer p{font-size:24px;color:var(--muted);line-height:1.6}
+
+    @media (max-width: 900px){
+      .parents-grid{grid-template-columns:1fr}
+      .details-grid,.map-grid,.gallery-grid,.passes-grid{grid-template-columns:1fr}
+    }
+
+    @media (max-width: 640px){
+      .container{width:min(100% - 20px, 900px)}
+      section{padding:52px 0}
+      .hero-card{padding:38px 18px}
+      .hero h1{font-size:86px}
+      .hero h2{font-size:52px}
+      .hero p,.card p,.timeline-content p,.section-title p{font-size:20px}
+      .countdown-grid{grid-template-columns:repeat(2,1fr)}
+      .timeline-item{grid-template-columns:1fr}
+      .timeline-dot{margin:0 auto}
+      .timeline-content h4,.timeline-content p{text-align:center}
+      .hero-actions,.rsvp-actions,.map-actions{flex-direction:column}
+      .btn{width:100%}
+      .gallery-item{min-height:190px}
+      .music-btn{width:50px;height:50px}
+      .forest-bg::before,.forest-bg::after{width:32vw;min-width:110px}
+    }
+  </style>
+</head>
+<body class="lock">
+  <div class="forest-bg" aria-hidden="true"></div>
+  <div class="petals" aria-hidden="true">
+    <span>❀</span><span>✿</span><span>❀</span><span>✿</span><span>❀</span><span>✿</span><span>❀</span><span>✿</span>
+  </div>
+
+  <audio id="music" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="cover" id="cover">
+    <div class="cover-card paper">
+      <div class="caps">Con enorme cariño</div>
+      <div class="cover-title script">Mis XV Años</div>
+      <div class="cover-sub">Te invito a abrir esta invitación y acompañarme en una tarde inolvidable.</div>
+      <div class="envelope" id="envelope" onclick="openInvitation()">
+        <div class="env-body"></div>
+        <div class="letter">
+          <div>
+            <div class="seal">H</div>
+            <div class="caps">Toca para abrir</div>
+            <div style="font-size:34px;color:var(--brown-dark);margin-top:6px;" class="script">Hannia Victoria</div>
+          </div>
+        </div>
+        <div class="env-flap"></div>
+      </div>
+      <button class="btn btn-primary" onclick="openInvitation()">Abrir invitación</button>
+    </div>
+  </div>
+
+  <button class="music-btn" title="Música" onclick="toggleMusic()">♪</button>
+
+  <main class="main" id="mainContent">
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="paper hero-card reveal">
+          <div class="caps">Junto con sus familias</div>
+          <h2 class="script">Hannia Victoria</h2>
+          <div style="font-size:36px;color:var(--brown-dark);margin:6px 0;">y</div>
+          <h1 class="script">Mis XV Años</h1>
+          <div class="caps">Te invitamos a celebrar este momento tan especial</div>
+          <div class="date-display">20.05.26</div>
+          <div class="caps">A las cuatro de la tarde</div>
+          <div class="divider"></div>
+          <p>
+            Con mucha ilusión deseo compartir contigo la alegría de mis quince años,
+            rodeada de quienes amo y de las personas más importantes en mi vida.
+          </p>
+          <div class="guest-tag">Invitación para: <strong id="guestName">Invitado especial</strong></div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="heroConfirm" target="_blank" rel="noopener">Confirmar asistencia</a>
+            <a class="btn btn-light" href="#pases">Ver mis pases</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container reveal">
+        <div class="section-title">
+          <div class="caps">Con amor</div>
+          <h3>Una celebración inolvidable</h3>
+          <p>
+            Tu presencia será parte de un recuerdo que guardaré para siempre en mi corazón.
+          </p>
+        </div>
+        <div class="paper card" style="padding:34px 28px; text-align:center;">
+          <p style="font-size:26px;color:var(--brown-dark);">
+            “Te espero para celebrar conmigo una tarde mágica, llena de alegría,
+            emoción y momentos especiales.”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container reveal">
+        <div class="section-title">
+          <div class="caps">Familia</div>
+          <h3>Quienes me acompañan</h3>
+        </div>
+        <div class="parents-grid">
+          <div class="paper card">
+            <h4>Mis papás</h4>
+            <p>Isaac Romero Baltazar<br>Nidia Isis Barra Elias</p>
+          </div>
+          <div class="paper card">
+            <h4>Mis padrinos</h4>
+            <p>Yanin Romero Baltazar<br>Rodolfo Baltazar Herrera</p>
+          </div>
+          <div class="paper card">
+            <h4>Quinceañera</h4>
+            <p>Hannia Victoria Romero Barra</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container reveal">
+        <div class="section-title">
+          <div class="caps">Cuenta regresiva</div>
+          <h3>Falta muy poco</h3>
+        </div>
+        <div class="countdown-grid">
+          <div class="paper count-box"><strong id="days">00</strong><span>Días</span></div>
+          <div class="paper count-box"><strong id="hours">00</strong><span>Horas</span></div>
+          <div class="paper count-box"><strong id="minutes">00</strong><span>Minutos</span></div>
+          <div class="paper count-box"><strong id="seconds">00</strong><span>Segundos</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container reveal">
+        <div class="section-title">
+          <div class="caps">Detalles del evento</div>
+          <h3>Información</h3>
+        </div>
+        <div class="details-grid">
+          <div class="paper info-box">
+            <h4>Ceremonia religiosa</h4>
+            <p><strong>Templo de San Juan Aquiahuac</strong><br>4:00 PM</p>
+          </div>
+          <div class="paper info-box">
+            <h4>Recepción</h4>
+            <p><strong>Hotel Posada Señorial</strong><br>5:00 PM</p>
+          </div>
+          <div class="paper info-box">
+            <h4>Código de vestimenta</h4>
+            <p>Formal / Elegante</p>
+          </div>
+          <div class="paper info-box">
+            <h4>Fecha</h4>
+            <p>20 de mayo de 2026</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container reveal">
+        <div class="section-title">
+          <div class="caps">Programa</div>
+          <h3>Itinerario</h3>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot">⛪</div>
+            <div class="paper timeline-content"><h4>4:00 PM — Misa</h4><p>Celebración religiosa en el Templo de San Juan Aquiahuac.</p></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">✨</div>
+            <div class="paper timeline-content"><h4>5:00 PM — Recepción</h4><p>Bienvenida en Hotel Posada Señorial.</p></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">👑</div>
+            <div class="paper timeline-content"><h4>Entrada de Hannia</h4><p>Presentación de la quinceañera.</p></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">🎶</div>
+            <div class="paper timeline-content"><h4>Vals</h4><p>Momento especial para compartir en familia.</p></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">🍽️</div>
+            <div class="paper timeline-content"><h4>Cena</h4><p>Convivencia, brindis y celebración.</p></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">💃</div>
+            <div class="paper timeline-content"><h4>Fiesta</h4><p>Música, baile y una noche inolvidable.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container reveal">
+        <div class="section-title">
+          <div class="caps">Galería</div>
+          <h3>Recuerdos</h3>
+          <p>Espacios listos para agregar las fotos de Hannia.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="paper gallery-item">Foto 1<br><span class="gallery-note">Agrega aquí una foto</span></div>
+          <div class="paper gallery-item">Foto 2<br><span class="gallery-note">Agrega aquí una foto</span></div>
+          <div class="paper gallery-item">Foto 3<br><span class="gallery-note">Agrega aquí una foto</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ubicaciones">
+      <div class="container reveal">
+        <div class="section-title">
+          <div class="caps">Ubicaciones</div>
+          <h3>Cómo llegar</h3>
+        </div>
+        <div class="map-grid">
+          <div class="paper map-box">
+            <h4>Templo de San Juan Aquiahuac</h4>
+            <p>Ceremonia religiosa</p>
+            <div class="map-actions">
+              <a class="btn btn-primary" href="https://maps.app.goo.gl/fAt9jFwkWtLzG75V9" target="_blank" rel="noopener">Abrir Google Maps</a>
+            </div>
+          </div>
+          <div class="paper map-box">
+            <h4>Hotel Posada Señorial</h4>
+            <p>Recepción</p>
+            <div class="map-actions">
+              <a class="btn btn-primary" href="https://maps.app.goo.gl/XR9TbXqtpPBtTA586" target="_blank" rel="noopener">Abrir Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container reveal">
+        <div class="paper card" style="text-align:center; padding:34px 24px;">
+          <div class="section-title" style="margin-bottom:10px;">
+            <div class="caps">Mesa de regalos</div>
+            <h3>Tu compañía es mi mejor regalo</h3>
+            <p>Si deseas tener un detalle conmigo, puedes hacerlo aquí.</p>
+          </div>
+          <a class="btn btn-light" href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/51990513" target="_blank" rel="noopener">Ver mesa de regalos</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container reveal">
+        <div class="paper card" style="text-align:center; padding:34px 24px;">
+          <div class="section-title" style="margin-bottom:10px;">
+            <div class="caps">Confirmación</div>
+            <h3>RSVP</h3>
+            <p>Por favor confirma si podrás acompañarnos en este día tan especial.</p>
+          </div>
+          <div class="rsvp-actions">
+            <a class="btn btn-primary" id="confirmYes" target="_blank" rel="noopener">Sí asistiré</a>
+            <a class="btn btn-outline" id="confirmNo" target="_blank" rel="noopener">No podré asistir</a>
+          </div>
+          <p style="margin-top:16px;font-size:18px;">WhatsApp de confirmación: 2217445410</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pases">
+      <div class="container reveal">
+        <div class="section-title">
+          <div class="caps">Pases</div>
+          <h3>Tu acceso al evento</h3>
+          <p>Esta sección queda al final para que el invitado vea claramente su nombre y el número de pases asignados.</p>
+        </div>
+        <div class="passes-grid">
+          <div class="paper pass-box">
+            <h4>Invitado / Familia</h4>
+            <p id="guestNameFinal" style="font-size:30px;color:var(--brown-dark);">Invitado especial</p>
+            <div class="divider"></div>
+            <p>Invitación personal e intransferible.</p>
+          </div>
+          <div class="paper pass-box">
+            <h4>Pases asignados</h4>
+            <div class="pass-highlight">
+              <div class="pass-number" id="guestPasses">1</div>
+            </div>
+            <p style="margin-top:14px;">Favor de respetar el número de pases indicado.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="paper">
+          <h3>Gracias por acompañarme</h3>
+          <p>Hannia Victoria Romero Barra<br>20 de mayo de 2026</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const CONFIG = {
+      quinceanera: 'Hannia Victoria Romero Barra',
+      fechaEvento: '2026-05-20T16:00:00',
+      whatsappConfirmacion: '522217445410'
+    };
+
+    function openInvitation(){
+      const cover = document.getElementById('cover');
+      const envelope = document.getElementById('envelope');
+      const main = document.getElementById('mainContent');
+      envelope.classList.add('open');
+      setTimeout(() => {
+        cover.classList.add('hide');
+        main.classList.add('show');
+        document.body.classList.remove('lock');
+      }, 900);
+    }
+
+    function readInvitationParams(){
+      const params = new URLSearchParams(window.location.search);
+      const name = params.get('invitado') || 'Invitado especial';
+      const passes = params.get('pases') || '1';
+
+      document.getElementById('guestName').textContent = name;
+      document.getElementById('guestNameFinal').textContent = name;
+      document.getElementById('guestPasses').textContent = passes;
+      setConfirmLinks(name, passes);
+    }
+
+    function setConfirmLinks(name, passes){
+      const yes = `Hola, confirmo mi asistencia a los XV años de ${CONFIG.quinceanera}. Mi nombre es: ${name}. Pases asignados: ${passes}.`;
+      const no = `Hola, gracias por la invitación a los XV años de ${CONFIG.quinceanera}. Soy ${name} y lamentablemente no podré asistir.`;
+      document.getElementById('confirmYes').href = `https://wa.me/${CONFIG.whatsappConfirmacion}?text=${encodeURIComponent(yes)}`;
+      document.getElementById('confirmNo').href = `https://wa.me/${CONFIG.whatsappConfirmacion}?text=${encodeURIComponent(no)}`;
+      document.getElementById('heroConfirm').href = `https://wa.me/${CONFIG.whatsappConfirmacion}?text=${encodeURIComponent(yes)}`;
+    }
+
+    function countdown(){
+      const target = new Date(CONFIG.fechaEvento).getTime();
+      const now = new Date().getTime();
+      const distance = target - now;
+      if(distance <= 0){
+        ['days','hours','minutes','seconds'].forEach(id => document.getElementById(id).textContent = '00');
+        return;
+      }
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((distance / (1000 * 60)) % 60);
+      const seconds = Math.floor((distance / 1000) % 60);
+      document.getElementById('days').textContent = String(days).padStart(2, '0');
+      document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+    }
+
+    function toggleMusic(){
+      const music = document.getElementById('music');
+      if(music.paused){
+        music.play().catch(() => alert('Sube un archivo llamado musica.mp3 o toca nuevamente la pantalla para permitir audio.'));
+      } else {
+        music.pause();
+      }
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+        }
+      });
+    }, {threshold:0.12});
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    document.addEventListener('keydown', (e) => {
+      if(e.key === 'Enter' && document.body.classList.contains('lock')) openInvitation();
+    });
+
+    readInvitationParams();
+    countdown();
+    setInterval(countdown, 1000);
+  </script>
+</body>
+</html>
